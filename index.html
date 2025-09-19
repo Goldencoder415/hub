@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>work</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+        <style>
+            .alert{
+                color:blue;
+                font-size:20px;
+                font-weight:bold;
+            }
+            </style>
+        </head>
+    <body>
+        <h1>this is html dom</h1>
+        <p>
+            this is html dom.This is fun
+        </p>
+        <script>
+            /*step one: Creating a div and adding it to document body */
+            var div = document.createElement("div");
+            div.id = "paragraph";
+            div.className = "alert";
+            div.innerHTML = "this is my first paragraph";
+            document.body.appendChild(div);
+
+                // Convert heading to emoji
+                var heading = document.getElementsByTagName("h1")[0];
+                if (heading) {
+                    heading.innerHTML = '&#128514;'; // Laughing emoji
+                }
+
+                // Update paragraph content
+                var para = document.querySelector('p');
+                if (para) {
+                    para.innerHTML = "<strong>hello world</strong>";
+                }
+        </script>
+    </body>
+</html>
